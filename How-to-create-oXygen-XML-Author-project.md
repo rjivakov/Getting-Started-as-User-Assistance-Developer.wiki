@@ -21,6 +21,4 @@ You need to:
 
 User will end up with empty XML document with just one line - "<?xml version="1.0" encoding="UTF-8"?>"
 
-# Example
-
 
